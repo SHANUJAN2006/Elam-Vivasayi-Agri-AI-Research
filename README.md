@@ -24,7 +24,7 @@ An accessible, voice-enabled AI assistant built using **Google AI Studio** to su
 * **Live Weather & Storm Alerts:** 7-day field forecasts and lightning/rain warnings.
 * **Fertilizer & Crop Guidance:** Tailored advice for paddy, brinjal, tomato, onion, chilli, moringa, and banana.
 
-🔗 **Live WEB Link:** [Launch Elam Vivasayi](file:///C:/Users/Vavuniya-NVCL/Downloads/Elam%20Vivasayi%20(1).pdf)
+🔗 **Live WEB Link:** [Launch Elam Vivasayi] file:///C:/Users/Vavuniya-NVCL/Downloads/Elam%20Vivasayi%20(1).pdf
 
 
 
