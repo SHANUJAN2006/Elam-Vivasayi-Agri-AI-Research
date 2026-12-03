@@ -1,3 +1,4 @@
+<img width="1366" height="768" alt="Screenshot (725)" src="https://github.com/user-attachments/assets/e0d86e0f-de3a-4f2d-b39f-6ca939163522" />
 # Assessing the Awareness, Readiness, and Barriers to AI Adoption Among Farmers in Northern Sri Lanka
 
 **Author:** Janarthanan Shanujan  
