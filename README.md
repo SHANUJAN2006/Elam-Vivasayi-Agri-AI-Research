@@ -26,5 +26,5 @@ An accessible, voice-enabled AI assistant built using **Google AI Studio** to su
 
 🔗 **Live WEB Link:**  https://drive.google.com/file/d/1WGR9qoSez6XHdIwfRzQN3MS4dEDRazir/view?usp=drive_link
 
-
+🔗 **LIVE APP LINK:**  https://ai.studio/apps/d265c7fb-a020-411c-8d9c-dc731826261d?fullscreenApplet=true
 
