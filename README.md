@@ -1,4 +1,4 @@
-<img width="1366" height="768" alt="Screenshot (721)" src="https://github.com/user-attachments/assets/ba4c61dc-b9d7-4e9b-bd1a-0f8c498a1390" />
+
 
 # Assessing the Awareness, Readiness, and Barriers to AI Adoption Among Farmers in Northern Sri Lanka
 
@@ -31,4 +31,6 @@ An accessible, voice-enabled AI assistant built using **Google AI Studio** to su
 🔗 **LIVE APP LINK:**  https://ai.studio/apps/d265c7fb-a020-411c-8d9c-dc731826261d?fullscreenApplet=true
 
 <img width="1366" height="768" alt="Screenshot (725)" src="https://github.com/user-attachments/assets/e0d86e0f-de3a-4f2d-b39f-6ca939163522" />
+
+<img width="1366" height="768" alt="Screenshot (721)" src="https://github.com/user-attachments/assets/ba4c61dc-b9d7-4e9b-bd1a-0f8c498a1390" />
 
