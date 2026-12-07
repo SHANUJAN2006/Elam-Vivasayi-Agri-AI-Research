@@ -30,7 +30,10 @@ An accessible, voice-enabled AI assistant built using **Google AI Studio** to su
 
 🔗 **DOI NUMBER**  https://doi.org/10.5281/zenodo.24914999
 
+🔗 **ORCID NUMBER** https://orcid.org/0009-0004-2627-4859
+
 🔗 **LIVE APP LINK:**  https://ai.studio/apps/d265c7fb-a020-411c-8d9c-dc731826261d?fullscreenApplet=true
+
 
 <img width="1366" height="768" alt="Screenshot (725)" src="https://github.com/user-attachments/assets/e0d86e0f-de3a-4f2d-b39f-6ca939163522" />
 
