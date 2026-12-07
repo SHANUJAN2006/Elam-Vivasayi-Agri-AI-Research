@@ -26,7 +26,7 @@ An accessible, voice-enabled AI assistant built using **Google AI Studio** to su
 * **Live Weather & Storm Alerts:** 7-day field forecasts and lightning/rain warnings.
 * **Fertilizer & Crop Guidance:** Tailored advice for paddy, brinjal, tomato, onion, chilli, moringa, and banana.
 
-🔗 **LIVE WEB Link:**  https://drive.google.com/file/d/1WGR9qoSez6XHdIwfRzQN3MS4dEDRazir/view?usp=drive_link
+🔗 **LIVE WEB Link:**  https://drive.google.com/file/d/1JFVfj4Au9oWj3lON12WkoY94Cjh1D1jT/view?usp=drive_link
 
 🔗 **DOI NUMBER**  https://doi.org/10.5281/zenodo.24914999
 
